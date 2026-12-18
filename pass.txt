@@ -1,0 +1,8 @@
+password
+123456
+msfadmin
+admin
+password123
+letmein
+senha123
+dvwa

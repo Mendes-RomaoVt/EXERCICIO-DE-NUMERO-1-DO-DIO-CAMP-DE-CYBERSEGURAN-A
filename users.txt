@@ -1,0 +1,8 @@
+admin
+root
+msfadmin
+user
+test
+guest
+dvwa
+administrator
